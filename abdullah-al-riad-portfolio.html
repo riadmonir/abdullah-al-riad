@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Abdullah Al Riad is a digital marketer, Android app developer and the Founder of trickmela.com. He works in digital marketing, CPA marketing, SEO, web development, web design, social media marketing and graphic design." />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="Abdullah Al Riad | Digital Marketer, Android App Developer and Founder of TrickMela" />
+<meta property="og:description" content="Portfolio of Abdullah Al Riad: digital marketing, CPA marketing, SEO, Android app development, web development, web design, social media marketing and graphic design." />
+<meta property="og:url" content="https://trickmela.com" />
+<link rel="icon" href="data:," />
+<title>Abdullah Al Riad | Digital Marketer, Android App Developer and Founder of TrickMela</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Abdullah Al Riad",
+  "jobTitle": "Founder and CEO",
+  "description": "Digital marketer and Android app developer. Founder of trickmela.com.",
+  "worksFor": { "@type": "Organization", "name": "TrickMela", "url": "https://trickmela.com" },
+  "url": "https://trickmela.com",
+  "sameAs": [
+    "https://x.com/riadmonir_me",
+    "https://www.pinterest.com/riadofficials/",
+    "https://github.com/riadmonir/abdullah-al-riad"
+  ],
+  "knowsAbout": ["Digital Marketing", "CPA Marketing", "SEO", "Android App Development", "Web Development", "Web Design", "Social Media Marketing", "Graphic Design"]
+}
+</script>
+<style>
+  :root{
+    --bg:#0c0c0c; --bg-2:#111111; --panel:#161616;
+    --ink:#f4f4f4; --muted:#a8a8a8; --faint:#7a7a7a; --line:rgba(255,255,255,.09);
+    --accent:#4be38a; --accent-ink:#06281a;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+    line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  h1,h2,h3{font-family:"Archivo",system-ui,sans-serif;line-height:1.12;margin:0;letter-spacing:-.01em}
+  p{margin:0}
+  a{color:inherit;text-decoration:none}
+  svg{display:block}
+  .wrap{width:min(1240px,100% - 56px);margin-inline:auto}
+  ::selection{background:var(--accent);color:var(--accent-ink)}
+
+  .columns{position:fixed;inset:0;z-index:0;pointer-events:none}
+  .columns .wrap{height:100%;display:grid;grid-template-columns:repeat(5,1fr)}
+  .columns i{border-left:1px solid rgba(255,255,255,.045)}
+  .columns i:last-child{border-right:1px solid rgba(255,255,255,.045)}
+  header,main,footer{position:relative;z-index:1}
+
+  .nav{position:fixed;top:0;left:0;right:0;z-index:60;background:rgba(12,12,12,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+  .nav-inner{display:flex;align-items:center;gap:28px;padding:20px 0}
+  .brand{margin-right:auto;font-family:"Archivo",sans-serif;font-size:17px;min-height:44px;display:inline-flex;align-items:center;gap:6px}
+  .brand .first{color:var(--muted);font-weight:600}
+  .brand .last{color:#fff;font-weight:800}
+  .nav-links{display:flex;gap:34px;align-items:center}
+  .nav-links a{font-weight:700;font-size:15px;color:var(--muted);min-height:44px;display:inline-flex;align-items:center;transition:color .2s}
+  .nav-links a:hover{color:#fff}
+  .nav-links a.active{color:var(--accent)}
+  .menu-btn{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:#fff;align-items:center;justify-content:center;cursor:pointer}
+
+  .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:130px 0 0;position:relative}
+  .hero-grid{display:grid;grid-template-columns:minmax(320px,520px) 1fr;gap:60px;align-items:end;flex:1}
+  .profile-panel{
+    position:relative;align-self:stretch;display:flex;flex-direction:column;justify-content:flex-end;
+    padding:56px 52px 44px 44px;margin-bottom:8px;
+    background:
+      radial-gradient(420px 340px at 78% 8%, rgba(75,227,138,.20), transparent 62%),
+      linear-gradient(160deg,#202020 0%,#141414 58%,#0e0e0e 100%);
+    clip-path:polygon(17% 0,100% 9%,84% 100%,0 92%);
+  }
+  .profile-panel .monogram{
+    font-family:"Archivo",sans-serif;font-weight:800;font-size:clamp(110px,13vw,176px);line-height:.95;
+    color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.28);letter-spacing:-.03em;margin-bottom:auto;padding-top:26px;
+  }
+  .profile-panel .monogram b{color:var(--accent);-webkit-text-stroke:0;font-weight:800}
+  .profile-panel h2{font-size:30px;color:#fff;margin-top:36px}
+  .profile-panel .role{color:var(--accent);font-weight:800;font-size:14.5px;margin-top:7px}
+  .profile-panel .desc{color:var(--muted);font-size:15px;margin-top:14px;max-width:34em}
+  .profile-social{display:flex;gap:10px;margin-top:24px}
+  .profile-social a{
+    width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.22);
+    display:grid;place-items:center;color:#e8e8e8;transition:border-color .2s,color .2s;
+  }
+  .profile-social a:hover{border-color:var(--accent);color:var(--accent)}
+  .profile-social svg{width:17px;height:17px;fill:currentColor}
+  .profile-social svg.stroke{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+  .hero-copy{padding-bottom:26px}
+  .hello{font-size:clamp(20px,2.1vw,27px);font-weight:500;color:#e9e9e9;max-width:24em;line-height:1.5}
+  .hello strong{color:var(--accent);font-weight:800}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;
+    padding:14px 30px;border-radius:999px;font-weight:800;font-size:15px;
+    transition:transform .18s ease,background .18s ease,border-color .18s ease,color .18s ease;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:var(--accent);color:var(--accent-ink)}
+  .btn-primary:hover{background:#67eda0}
+  .btn-ghost{border:1px solid rgba(255,255,255,.28);color:#fff}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+  .hero-bottom{display:grid;grid-template-columns:minmax(320px,520px) 1fr;gap:60px;align-items:end;padding:44px 0 54px}
+  .hero-links{font-size:14.5px;color:var(--muted);display:grid;gap:7px}
+  .hero-links a{color:#dcdcdc;font-weight:700;display:inline-flex;min-height:30px;align-items:center;gap:8px;overflow-wrap:anywhere}
+  .hero-links a:hover{color:var(--accent)}
+  .hero-links span{color:var(--faint);font-weight:800}
+  .typed-line{
+    font-family:"Archivo",sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.08;
+    font-size:clamp(38px,5.6vw,82px);color:#fff;min-height:1.12em;
+  }
+  .typed-line .typed{color:var(--accent)}
+  .caret{display:inline-block;width:5px;height:.92em;background:var(--accent);margin-left:8px;vertical-align:-.08em;animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+
+  .follow-rail{
+    position:absolute;right:26px;top:50%;transform:translateY(-38%);z-index:5;
+    display:flex;flex-direction:column;align-items:center;gap:20px;
+  }
+  .follow-rail .label{writing-mode:vertical-rl;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.06em}
+  .follow-rail .rule{width:1px;height:64px;background:rgba(255,255,255,.35)}
+  .follow-rail a{width:40px;height:40px;display:grid;place-items:center;color:var(--muted);transition:color .2s}
+  .follow-rail a:hover{color:var(--accent)}
+  .follow-rail svg{width:17px;height:17px;fill:currentColor}
+
+  section{padding:110px 0}
+  .section-head{margin-bottom:56px}
+  .section-head .small{font-size:14px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:16px;display:flex;align-items:center;gap:14px}
+  .section-head .small::after{content:"";height:1px;width:64px;background:rgba(75,227,138,.5)}
+  .section-head h2{font-size:clamp(34px,4.4vw,56px);font-weight:800;color:#fff}
+  .section-head p{color:var(--muted);margin-top:18px;font-size:17px;max-width:44em}
+
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}
+  .about-copy p{color:var(--muted);font-size:17.5px;margin-bottom:20px}
+  .about-copy p strong{color:#fff}
+  .about-copy p .accent{color:var(--accent);font-weight:800}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:42px}
+  .stat{border-top:2px solid rgba(255,255,255,.14);padding-top:20px}
+  .stat b{display:block;font-family:"Archivo",sans-serif;font-size:34px;font-weight:800;color:#fff;line-height:1.1}
+  .stat b em{font-style:normal;color:var(--accent)}
+  .stat span{color:var(--muted);font-size:13.5px;font-weight:700}
+  .info-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:34px}
+  .info-card h3{font-size:20px;color:#fff;margin-bottom:8px}
+  .info-row{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-top:1px solid var(--line);font-size:15px}
+  .info-row:first-of-type{border-top:none}
+  .info-row span{color:var(--faint);font-weight:800;flex:none}
+  .info-row b{text-align:right;font-weight:700;color:#eee}
+  .info-row a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+
+  .services{background:var(--bg-2);border-block:1px solid var(--line)}
+  .service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .service{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:30px 26px;transition:transform .2s ease,border-color .2s ease}
+  .service:hover{transform:translateY(-5px);border-color:rgba(75,227,138,.55)}
+  .service .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}
+  .service .icon{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(75,227,138,.12);color:var(--accent)}
+  .service .icon svg{width:25px;height:25px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .service .num{font-family:"Archivo",sans-serif;font-weight:800;color:rgba(255,255,255,.22);font-size:17px}
+  .service h3{font-size:18.5px;color:#fff;margin-bottom:10px}
+  .service p{color:var(--muted);font-size:14.5px}
+
+  .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .skill-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:32px 28px}
+  .skill-card h3{font-size:19px;color:#fff;margin-bottom:6px}
+  .skill-card>p{color:var(--muted);font-size:14.5px;margin-bottom:22px}
+  .skill-list{list-style:none;margin:0;padding:0;display:grid;gap:13px}
+  .skill-list li{display:flex;gap:12px;align-items:center;font-weight:700;font-size:15px;color:#e6e6e6}
+  .skill-list .tick{width:24px;height:24px;border-radius:7px;flex:none;display:grid;place-items:center;background:rgba(75,227,138,.14);color:var(--accent)}
+
+  .resume{background:var(--bg-2);border-block:1px solid var(--line)}
+  .timeline{max-width:880px}
+  .entry{display:grid;grid-template-columns:190px 1fr;gap:36px;padding:36px 0;border-top:1px solid var(--line)}
+  .entry:first-child{border-top:none;padding-top:6px}
+  .entry .when{font-family:"Archivo",sans-serif;font-weight:800;color:var(--accent);font-size:15px;padding-top:4px}
+  .entry h3{font-size:22px;color:#fff}
+  .entry .where{color:var(--muted);font-weight:700;font-size:14.5px;margin:5px 0 12px}
+  .entry p{color:var(--muted);font-size:15.5px;max-width:42em}
+  .entry .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .tag{padding:5px 13px;border-radius:999px;font-size:12.5px;font-weight:800;border:1px solid rgba(75,227,138,.4);color:#a9f2c6;background:rgba(75,227,138,.08)}
+
+  .work-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:20px}
+  .work-card{border:1px solid var(--line);border-radius:22px;padding:44px;background:var(--panel);position:relative;overflow:hidden}
+  .work-card.featured{background:radial-gradient(480px 300px at 92% 0%, rgba(75,227,138,.22), transparent 62%),linear-gradient(155deg,#1c1c1c,#101010)}
+  .work-card .kind{font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+  .work-card h3{font-size:clamp(28px,3.2vw,40px);color:#fff}
+  .work-card p{color:var(--muted);margin-top:16px;font-size:16px;max-width:38em}
+  .work-card .tags{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 34px}
+  .browser{margin-top:38px;background:#f4f6f4;color:#17211a;border-radius:16px 16px 0 0;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.45)}
+  .browser-bar{display:flex;align-items:center;gap:7px;padding:12px 16px;background:#e2e8e2;border-bottom:1px solid #cfdacf}
+  .browser-bar i{width:11px;height:11px;border-radius:50%}
+  .browser-bar i:nth-child(1){background:#f26d6d}.browser-bar i:nth-child(2){background:#f2c14e}.browser-bar i:nth-child(3){background:#3ecf8e}
+  .browser-bar .url{margin-left:10px;flex:1;background:#fff;border:1px solid #cfdacf;border-radius:8px;padding:5px 12px;font-size:13px;font-weight:700;color:#4a5a4e;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .browser-body{padding:26px 28px 8px}
+  .browser-body .site-name{font-family:"Archivo",sans-serif;font-size:25px;font-weight:800}
+  .browser-body .site-name span{color:#0a8a4c}
+  .browser-body .site-sub{color:#5c6d60;font-size:14px;margin:5px 0 14px}
+  .topic{display:flex;align-items:center;gap:14px;padding:13px 0;border-top:1px solid #dde5dd}
+  .topic .t-icon{width:38px;height:38px;border-radius:11px;flex:none;display:grid;place-items:center;background:#dcf3e4;color:#0a8a4c}
+  .topic .t-icon svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .topic b{display:block;font-size:14.5px;line-height:1.35}
+  .topic span{font-size:12.5px;color:#72826f;font-weight:600}
+  .repo-lines{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13.5px;background:#0a0a0a;border:1px solid var(--line);border-radius:14px;padding:20px;margin:28px 0 34px;color:#c9c9c9;display:grid;gap:8px;overflow-wrap:anywhere}
+  .repo-lines .g{color:var(--accent)}
+
+  .contact h2.big{font-size:clamp(40px,6vw,76px);font-weight:800;color:#fff;line-height:1.05;max-width:14em}
+  .contact h2.big .accent{color:var(--accent)}
+  .contact .lead{color:var(--muted);font-size:17.5px;max-width:40em;margin:26px 0 40px}
+  .contact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px}
+  .contact-card{border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--panel);transition:border-color .2s,transform .2s;display:block}
+  .contact-card:hover{border-color:rgba(75,227,138,.55);transform:translateY(-4px)}
+  .contact-card .icon{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;color:#fff;margin-bottom:20px}
+  .contact-card .icon svg{width:19px;height:19px;fill:currentColor}
+  .contact-card .icon svg.stroke{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .contact-card b{display:block;font-family:"Archivo",sans-serif;font-size:17px;color:#fff}
+  .contact-card span{color:var(--muted);font-size:14px;font-weight:600;overflow-wrap:anywhere}
+
+  footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .footer-inner{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center;justify-content:space-between;color:var(--muted);font-size:14.5px;font-weight:600}
+  .footer-inner .brand{font-size:15px;min-height:0}
+  .footer-links{display:flex;gap:26px;flex-wrap:wrap}
+  .footer-links a{display:inline-flex;align-items:center;min-height:40px;font-weight:700;color:var(--muted)}
+  .footer-links a:hover{color:var(--accent)}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .caret{animation:none}
+    .btn,.service,.contact-card{transition:none}
+    .btn:hover,.service:hover,.contact-card:hover{transform:none}
+  }
+  @media (max-width:1080px){
+    .service-grid{grid-template-columns:1fr 1fr}
+    .contact-grid{grid-template-columns:1fr 1fr}
+    .follow-rail{display:none}
+  }
+  @media (max-width:900px){
+    .hero{padding-top:104px}
+    .hero-grid{grid-template-columns:1fr;gap:44px}
+    .profile-panel{clip-path:polygon(9% 0,100% 4%,94% 100%,0 96%);padding:44px 40px 40px 36px;min-height:440px}
+    .hero-bottom{grid-template-columns:1fr;gap:30px;padding:38px 0 48px}
+    .about-grid{grid-template-columns:1fr;gap:44px}
+    .skills-grid{grid-template-columns:1fr}
+    .work-grid{grid-template-columns:1fr}
+    section{padding:76px 0}
+  }
+  @media (max-width:680px){
+    .wrap{width:calc(100% - 40px)}
+    .menu-btn{display:inline-flex}
+    .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:#101010;border-bottom:1px solid var(--line);padding:14px 20px 22px}
+    .nav-links.open{display:flex}
+    .nav-links a{padding:12px 6px;font-size:17px}
+    .service-grid,.contact-grid{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    .entry{grid-template-columns:1fr;gap:10px;padding:30px 0}
+    .work-card{padding:34px 26px}
+    .info-card{padding:28px 24px}
+    .hero-actions .btn{flex:1 1 100%}
+    .profile-panel{padding:40px 34px 36px 30px;min-height:400px}
+    .footer-inner{justify-content:center;text-align:center}
+  }
+</style>
+</head>
+<body>
+
+<div class="columns" aria-hidden="true"><div class="wrap"><i></i><i></i><i></i><i></i><i></i></div></div>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#home" aria-label="Abdullah Al Riad, back to top">
+      <span class="first">Abdullah</span><span class="last">Al Riad</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#resume">Resume</a>
+      <a href="#works">Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <div class="hero" id="home">
+    <div class="follow-rail">
+      <span class="label">Follow Me</span>
+      <span class="rule" aria-hidden="true"></span>
+      <a href="https://x.com/riadmonir_me" target="_blank" rel="noopener" aria-label="Abdullah Al Riad on X">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2.1h3.4l-7.4 8.5 8.7 11.3h-6.8l-5.3-6.9-6.1 6.9H2l7.9-9.1L1.5 2.1h7l4.8 6.3 5.6-6.3zm-1.2 17.8h1.9L7.4 4H5.4l12.3 15.9z"/></svg>
+      </a>
+      <a href="https://www.pinterest.com/riadofficials/" target="_blank" rel="noopener" aria-label="Abdullah Al Riad on Pinterest">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12c0 4.2 2.6 7.8 6.3 9.3-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.8 0-2.5-1.8-4.3-4.4-4.3-3 0-4.7 2.2-4.7 4.5 0 .9.3 1.9.8 2.4.1.1.1.2.1.3l-.3 1.1c0 .2-.2.2-.4.1-1.2-.6-2-2.3-2-3.8 0-3.1 2.2-5.9 6.5-5.9 3.4 0 6 2.4 6 5.7 0 3.4-2.1 6.1-5.1 6.1-1 0-1.9-.5-2.3-1.1l-.6 2.3c-.2.9-.8 2-1.2 2.6.9.3 1.9.4 2.9.4 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+      </a>
+      <a href="https://github.com/riadmonir/abdullah-al-riad" target="_blank" rel="noopener" aria-label="Abdullah Al Riad on GitHub">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 1.3.4.7 1.6v3.9c0 .4.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5z"/></svg>
+      </a>
+    </div>
+
+    <div class="wrap hero-grid">
+      <aside class="profile-panel" aria-label="Profile summary">
+        <div class="monogram" aria-hidden="true">A<b>R</b></div>
+        <h2>Abdullah Al Riad</h2>
+        <p class="role">Digital Marketer and Android App Developer</p>
+        <p class="desc">Founder of trickmela.com. About 5 years of experience across marketing, SEO, apps, websites and design.</p>
+        <div class="profile-social">
+          <a href="https://x.com/riadmonir_me" target="_blank" rel="noopener" aria-label="X profile, @riadmonir_me">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2.1h3.4l-7.4 8.5 8.7 11.3h-6.8l-5.3-6.9-6.1 6.9H2l7.9-9.1L1.5 2.1h7l4.8 6.3 5.6-6.3zm-1.2 17.8h1.9L7.4 4H5.4l12.3 15.9z"/></svg>
+          </a>
+          <a href="https://www.pinterest.com/riadofficials/" target="_blank" rel="noopener" aria-label="Pinterest profile, riadofficials">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12c0 4.2 2.6 7.8 6.3 9.3-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.8 0-2.5-1.8-4.3-4.4-4.3-3 0-4.7 2.2-4.7 4.5 0 .9.3 1.9.8 2.4.1.1.1.2.1.3l-.3 1.1c0 .2-.2.2-.4.1-1.2-.6-2-2.3-2-3.8 0-3.1 2.2-5.9 6.5-5.9 3.4 0 6 2.4 6 5.7 0 3.4-2.1 6.1-5.1 6.1-1 0-1.9-.5-2.3-1.1l-.6 2.3c-.2.9-.8 2-1.2 2.6.9.3 1.9.4 2.9.4 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+          </a>
+          <a href="https://github.com/riadmonir/abdullah-al-riad" target="_blank" rel="noopener" aria-label="GitHub repository, abdullah-al-riad">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 1.3.4.7 1.6v3.9c0 .4.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5z"/></svg>
+          </a>
+          <a href="https://trickmela.com" target="_blank" rel="noopener" aria-label="Website, trickmela.com">
+            <svg class="stroke" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.9 5.7 3.9 9S14.5 18.4 12 21c-2.5-2.6-3.9-5.7-3.9-9S9.5 5.6 12 3z"/></svg>
+          </a>
+        </div>
+      </aside>
+
+      <div class="hero-copy">
+        <h1 class="hello">Hello, I&rsquo;m <strong>Abdullah Al Riad</strong>, Digital Marketer, Android App Developer and Founder of trickmela.com.</h1>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">View my work</a>
+          <a class="btn btn-ghost" href="#contact">Contact me</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap hero-bottom">
+      <div class="hero-links">
+        <a href="https://trickmela.com" target="_blank" rel="noopener"><span>W:</span> trickmela.com</a>
+        <a href="https://github.com/riadmonir/abdullah-al-riad" target="_blank" rel="noopener"><span>G:</span> github.com/riadmonir/abdullah-al-riad</a>
+      </div>
+      <p class="typed-line" aria-label="I build websites, I develop mobile apps, I grow brands with SEO and CPA marketing">
+        I <span class="typed" id="typed" aria-hidden="true">build websites</span><span class="caret" aria-hidden="true"></span>
+      </p>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="small">About</p>
+        <h2>Marketing, apps and design<br />under one roof</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>I am <strong>Abdullah Al Riad</strong>, a digital marketer, Android app developer and the <span class="accent">Founder of trickmela.com</span>, a Bengali tech tips and digital marketing blog that helps everyday readers solve tech problems and learn how online marketing really works.</p>
+          <p>Over the past 5 years I have worked across the full online growth picture: planning digital marketing and CPA marketing campaigns, improving search visibility with SEO, developing Android apps, building and designing websites, growing social media profiles and creating the graphics that tie it all together.</p>
+          <p>My approach is simple. Understand the audience first, then use the right channel, the right message and clean design to turn visitors into loyal readers and customers.</p>
+          <div class="stats">
+            <div class="stat"><b>5<em>+</em></b><span>Years of experience</span></div>
+            <div class="stat"><b>8</b><span>Core services</span></div>
+            <div class="stat"><b>1</b><span>Own platform, TrickMela</span></div>
+          </div>
+        </div>
+        <div class="info-card">
+          <h3>Personal info</h3>
+          <div class="info-row"><span>Name</span><b>Abdullah Al Riad</b></div>
+          <div class="info-row"><span>Role</span><b>Founder and CEO</b></div>
+          <div class="info-row"><span>Website</span><b><a href="https://trickmela.com" target="_blank" rel="noopener">trickmela.com</a></b></div>
+          <div class="info-row"><span>Experience</span><b>About 5 years</b></div>
+          <div class="info-row"><span>Focus</span><b>Digital marketing, apps and online growth</b></div>
+          <div class="info-row"><span>GitHub</span><b><a href="https://github.com/riadmonir/abdullah-al-riad" target="_blank" rel="noopener">abdullah-al-riad</a></b></div>
+          <div class="info-row"><span>X</span><b><a href="https://x.com/riadmonir_me" target="_blank" rel="noopener">@riadmonir_me</a></b></div>
+          <div class="info-row"><span>Pinterest</span><b><a href="https://www.pinterest.com/riadofficials/" target="_blank" rel="noopener">riadofficials</a></b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="small">Services</p>
+        <h2>What I do</h2>
+        <p>From getting found on Google to building the app or website itself, these are the services I offer.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service">
+          <div class="top"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l14-6v14L3 13v-2z"/><path d="M7 13v5a2 2 0 0 0 4 0v-4"/></svg></div><span class="num">01</span></div>
+          <h3>Digital Marketing</h3>
+          <p>Complete online marketing plans that bring the right audience to your website and keep them coming back.</p>
+        </article>
+        <article class="service">
+          <div class="top"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></div><span class="num">02</span></div>
+          <h3>CPA Marketing</h3>
+          <p>Cost per action campaigns focused on real conversions, with traffic sources matched to the offer and the audience.</p>
+        </article>
+        <article class="service">
+          <div class="top"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><span class="num">03</span></div>
+          <h3>SEO</h3>
+          <p>Search engine optimisation that helps your pages rank on Google and brings steady, free organic traffic.</p>
+        </article>
+        <article class="service">
+          <div class="top"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg></div><span class="num">04</span></div>
+          <h3>Android App Development</h3>
+          <p>Android apps built around a clear purpose, with a clean interface that is easy for anyone to use.</p>
+        </article>
+        <article class="service">
+          <div class="top"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></div><span class="num">05</span></div>
+          <h3>Web Development</h3>
+          <p>Fast, reliable websites and blogs that load quickly and work well on every screen size.</p>
+        </article>
+        <article class="service">
+          <div class="top"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg></div><span class="num">06</span></div>
+          <h3>Web Design</h3>
+          <p>Clean, modern page design that looks professional and makes it easy for visitors to take action.</p>
+        </article>
+        <article class="service">
+          <div class="top"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8.6 10.6l6.8-3.2M8.6 13.4l6.8 3.2"/></svg></div><span class="num">07</span></div>
+          <h3>Social Media Marketing</h3>
+          <p>Profile setup, content ideas and growth strategies for platforms like X and Pinterest that build a real following.</p>
+        </article>
+        <article class="service">
+          <div class="top"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.5 5.5L20 10l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-1.5L12 3z"/></svg></div><span class="num">08</span></div>
+          <h3>Graphic Design</h3>
+          <p>Eye catching graphics for social media, blog thumbnails and marketing creatives that match your brand.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="small">Skills</p>
+        <h2>Skills and knowledge</h2>
+        <p>A practical mix of marketing, development and design skills, sharpened by running a live content platform.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Marketing</h3>
+          <p>Campaigns and growth work across paid and organic channels.</p>
+          <ul class="skill-list">
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Digital Marketing</li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>CPA Marketing</li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Social Media Marketing</li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Pinterest Marketing</li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Content Strategy</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Development</h3>
+          <p>Apps and websites, from first layout to launch.</p>
+          <ul class="skill-list">
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Android App Development</li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Web Development</li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Web Design</li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Blog Setup and Management</li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Mobile Friendly Layout</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>SEO and Design</h3>
+          <p>Getting pages found, clicked and remembered.</p>
+          <ul class="skill-list">
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Keyword Research</li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>On Page SEO</li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Technical SEO</li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Graphic Design</li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Thumbnail and Pin Design</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume -->
+  <section id="resume" class="resume">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="small">Resume</p>
+        <h2>Experience</h2>
+        <p>About 5 years of hands on work across marketing, development and design.</p>
+      </div>
+      <div class="timeline">
+        <article class="entry">
+          <div class="when">Present</div>
+          <div>
+            <h3>Founder and CEO</h3>
+            <p class="where">trickmela.com</p>
+            <p>Built and runs TrickMela, a Bengali tech tips and digital marketing blog. The work covers content planning and writing, SEO, website management, graphic design and social media growth across X and Pinterest.</p>
+            <div class="tags"><span class="tag">Content</span><span class="tag">SEO</span><span class="tag">Web Management</span><span class="tag">Social Media</span></div>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="when">About 5 years</div>
+          <div>
+            <h3>Digital Marketer</h3>
+            <p class="where">Digital marketing, CPA marketing and SEO</p>
+            <p>Plans and runs online marketing with a focus on real results: the right audience, clear messaging and steady organic growth through search. CPA campaigns are matched to the offer and tracked by conversion, not just clicks.</p>
+            <div class="tags"><span class="tag">Digital Marketing</span><span class="tag">CPA Marketing</span><span class="tag">SEO</span></div>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="when">Ongoing</div>
+          <div>
+            <h3>Android App Developer</h3>
+            <p class="where">Android app development</p>
+            <p>Develops Android apps with a clean, simple interface, built around what the user actually needs to get done on a phone.</p>
+            <div class="tags"><span class="tag">Android</span><span class="tag">Mobile Apps</span></div>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="when">Ongoing</div>
+          <div>
+            <h3>Web Developer and Designer</h3>
+            <p class="where">Web development, web design and graphic design</p>
+            <p>Builds and designs fast, mobile friendly websites and blogs, plus the graphics around them: social media creatives, blog thumbnails and pin designs that match the brand.</p>
+            <div class="tags"><span class="tag">Web Development</span><span class="tag">Web Design</span><span class="tag">Graphic Design</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="small">Works</p>
+        <h2>Featured project</h2>
+      </div>
+      <div class="work-grid">
+        <article class="work-card featured">
+          <p class="kind">Founder and CEO</p>
+          <h3>trickmela.com</h3>
+          <p>TrickMela is a Bengali tech tips and digital marketing blog. It publishes practical guides on technology, apps, SEO, social media and online income, written in simple language for everyday readers.</p>
+          <p>Running TrickMela means wearing every hat: writing and editing content, SEO, website management, graphic design and social media growth across X and Pinterest.</p>
+          <div class="tags">
+            <span class="tag">Tech Tips</span>
+            <span class="tag">Digital Marketing</span>
+            <span class="tag">SEO Guides</span>
+            <span class="tag">Social Media Tips</span>
+          </div>
+          <a class="btn btn-primary" href="https://trickmela.com" target="_blank" rel="noopener">Visit trickmela.com
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+          <div class="browser" aria-hidden="true">
+            <div class="browser-bar"><i></i><i></i><i></i><span class="url">trickmela.com</span></div>
+            <div class="browser-body">
+              <div class="site-name">Trick<span>Mela</span></div>
+              <p class="site-sub">Bengali tech tips and digital marketing blog</p>
+              <div class="topic">
+                <span class="t-icon"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg></span>
+                <div><b>Tech Tips and Tricks</b><span>Mobile, apps and everyday technology</span></div>
+              </div>
+              <div class="topic">
+                <span class="t-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+                <div><b>SEO and Blogging Guides</b><span>Rank higher and grow organic traffic</span></div>
+              </div>
+              <div class="topic">
+                <span class="t-icon"><svg viewBox="0 0 24 24"><path d="M3 11l14-6v14L3 13v-2z"/><path d="M7 13v5a2 2 0 0 0 4 0v-4"/></svg></span>
+                <div><b>Digital Marketing</b><span>Social media, CPA and online income</span></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <p class="kind">GitHub</p>
+          <h3>abdullah-al-riad</h3>
+          <p>My GitHub repository under the Abdullah Al Riad name, with my profile, services and links in one place.</p>
+          <div class="repo-lines" aria-hidden="true">
+            <span><span class="g">#</span> Abdullah Al Riad</span>
+            <span>Founder of trickmela.com</span>
+            <span>Digital Marketing, CPA, SEO</span>
+            <span>Android Apps, Web, Design</span>
+          </div>
+          <a class="btn btn-ghost" href="https://github.com/riadmonir/abdullah-al-riad" target="_blank" rel="noopener">Open on GitHub
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact" style="padding-top:20px">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:0">
+        <p class="small">Contact</p>
+      </div>
+      <h2 class="big">Have a project in mind?<br />Let&rsquo;s <span class="accent">talk.</span></h2>
+      <p class="lead">Whether you need help with marketing, SEO, an Android app, a new website or social media growth, the fastest way to reach me is on X. You can also see my latest work on TrickMela, Pinterest and GitHub.</p>
+      <a class="btn btn-primary" href="https://x.com/riadmonir_me" target="_blank" rel="noopener">Message me on X
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </a>
+
+      <div class="contact-grid">
+        <a class="contact-card" href="https://trickmela.com" target="_blank" rel="noopener">
+          <span class="icon"><svg class="stroke" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.9 5.7 3.9 9S14.5 18.4 12 21c-2.5-2.6-3.9-5.7-3.9-9S9.5 5.6 12 3z"/></svg></span>
+          <b>Website</b>
+          <span>trickmela.com</span>
+        </a>
+        <a class="contact-card" href="https://x.com/riadmonir_me" target="_blank" rel="noopener">
+          <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2.1h3.4l-7.4 8.5 8.7 11.3h-6.8l-5.3-6.9-6.1 6.9H2l7.9-9.1L1.5 2.1h7l4.8 6.3 5.6-6.3zm-1.2 17.8h1.9L7.4 4H5.4l12.3 15.9z"/></svg></span>
+          <b>X (Twitter)</b>
+          <span>@riadmonir_me</span>
+        </a>
+        <a class="contact-card" href="https://www.pinterest.com/riadofficials/" target="_blank" rel="noopener">
+          <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12c0 4.2 2.6 7.8 6.3 9.3-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.8 0-2.5-1.8-4.3-4.4-4.3-3 0-4.7 2.2-4.7 4.5 0 .9.3 1.9.8 2.4.1.1.1.2.1.3l-.3 1.1c0 .2-.2.2-.4.1-1.2-.6-2-2.3-2-3.8 0-3.1 2.2-5.9 6.5-5.9 3.4 0 6 2.4 6 5.7 0 3.4-2.1 6.1-5.1 6.1-1 0-1.9-.5-2.3-1.1l-.6 2.3c-.2.9-.8 2-1.2 2.6.9.3 1.9.4 2.9.4 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></span>
+          <b>Pinterest</b>
+          <span>riadofficials</span>
+        </a>
+        <a class="contact-card" href="https://github.com/riadmonir/abdullah-al-riad" target="_blank" rel="noopener">
+          <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 1.3.4.7 1.6v3.9c0 .4.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5z"/></svg></span>
+          <b>GitHub</b>
+          <span>riadmonir/abdullah-al-riad</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span class="brand"><span class="first">Abdullah</span><span class="last">Al Riad</span></span>
+    <span>© 2026 Abdullah Al Riad. Founder of trickmela.com.</span>
+    <nav class="footer-links" aria-label="Social links">
+      <a href="https://trickmela.com" target="_blank" rel="noopener">TrickMela</a>
+      <a href="https://x.com/riadmonir_me" target="_blank" rel="noopener">X</a>
+      <a href="https://www.pinterest.com/riadofficials/" target="_blank" rel="noopener">Pinterest</a>
+      <a href="https://github.com/riadmonir/abdullah-al-riad" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var menuBtn = document.getElementById('menuBtn');
+    var navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', function () {
+      var open = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
+    navLinks.addEventListener('click', function (event) {
+      if (event.target.tagName === 'A') {
+        navLinks.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        menuBtn.setAttribute('aria-label', 'Open menu');
+      }
+    });
+
+    // Highlight the nav item for the section in view
+    var links = navLinks.querySelectorAll('a');
+    var sections = [];
+    links.forEach(function (link) {
+      var target = document.querySelector(link.getAttribute('href'));
+      if (target) sections.push({ link: link, target: target });
+    });
+    if ('IntersectionObserver' in window) {
+      var spy = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            sections.forEach(function (s) {
+              s.link.classList.toggle('active', s.target === entry.target);
+            });
+          }
+        });
+      }, { rootMargin: '-40% 0px -55% 0px' });
+      sections.forEach(function (s) { spy.observe(s.target); });
+    }
+
+    // Rotating typed headline, like the demo
+    var typed = document.getElementById('typed');
+    var phrases = [
+      'build websites',
+      'develop mobile apps',
+      'grow brands with SEO and CPA marketing'
+    ];
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) {
+      typed.textContent = phrases[0];
+      return;
+    }
+    var phraseIndex = 0;
+    var charIndex = phrases[0].length;
+    var deleting = false;
+    function tick() {
+      var phrase = phrases[phraseIndex];
+      if (!deleting) {
+        charIndex++;
+        if (charIndex >= phrase.length) {
+          charIndex = phrase.length;
+          deleting = true;
+          typed.textContent = phrase;
+          setTimeout(tick, 2400);
+          return;
+        }
+      } else {
+        charIndex--;
+        if (charIndex <= 0) {
+          charIndex = 0;
+          deleting = false;
+          phraseIndex = (phraseIndex + 1) % phrases.length;
+          typed.textContent = '';
+          setTimeout(tick, 350);
+          return;
+        }
+      }
+      typed.textContent = phrase.slice(0, charIndex);
+      setTimeout(tick, deleting ? 32 : 68);
+    }
+    setTimeout(function () { deleting = true; tick(); }, 2400);
+  })();
+</script>
+</body>
+</html>
